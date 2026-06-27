@@ -15,3 +15,6 @@ Projects
  build another project section with six card box but should have a heading "projects", 
 first, second, third, fourth, fifth card box should have a html and CSS icon as the picture of the card box, then under it have thirty lorem words, then under it a button "view code"
 sixth and last card box should have a html and Tailwind CSS icon as the picture of the card box, then under it have thirty lorem words, then under it a button "view code", add a border radius to the card box and a rare but unique hover effect on the card box
+
+Footer
+finally add a footer section, let it contain the name Dindu with linkedin icon, github icon, x app icon and whatsapp icon, each icon should have links attached to them, let the height not be more than 7rem and make the footer section sticky
