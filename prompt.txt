@@ -1,0 +1,17 @@
+I am new to software development and I want you to help me build a menu and hero section of a portfolio website called DINDU
+Let the menu bar have a navigation bar with the following items, home, resume, projects, about, contact.
+Let the menu bar be captured inside a transparent frame and let the letterings be green so they are legible
+Let the menu bar be sticky too
+Then in the hero section, Let it contain the text "Chimdindu Ude Chiemerie", in the next line "Full-stack Web developer" and then two buttons under, one should be a contact button and the other should be a resume button.
+Insert the attached picture as the background image of the hero section, remove the background in the picture and add a plain color that would fit the background of the picture and also for the background image of the menu and hero section
+Add an overlay to the hero section making the background a little bit darker and making the texts and buttons more visible to the viewer 
+Design all these with just html and external CSS styling, no JavaScript and let it be responsive to different major screen sizes, let the IDE be visual studio code and please the codes should not be too advanced as i am new to coding and let it be mobile first responsive. Make use of black and green color in this website, let it blend so well.
+
+About 
+Thanks, please build another section with the heading "About Me" and with text "As an aspiring full-stack web developer, I blend a passion for clean frontend design with a curiosity for robust backend architecture. I love turning complex problems into intuitive, user-friendly digital experiences. My foundation includes HTML, CSS, JavaScript, and modern frameworks, and I am actively expanding my toolkit.
+ I thrive in fast-paced environments where continuous learning is required. Beyond writing code, I bring a collaborative mindset, sharp attention to detail, and a relentless drive to build scalable, impactful web applications. I am ready to contribute, adapt, and grow with a forward-thinking engineering team." then under it add a button "Resume", let the button have this animation that it appears from the left to the center of the div container
+
+Projects
+ build another project section with six card box but should have a heading "projects", 
+first, second, third, fourth, fifth card box should have a html and CSS icon as the picture of the card box, then under it have thirty lorem words, then under it a button "view code"
+sixth and last card box should have a html and Tailwind CSS icon as the picture of the card box, then under it have thirty lorem words, then under it a button "view code", add a border radius to the card box and a rare but unique hover effect on the card box
